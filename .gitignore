@@ -1,0 +1,20 @@
+# Ignore all files by default
+*
+
+# Allow folders
+!*/
+
+# Allow C++ source files
+!*.cpp
+!*.CPP
+!*.h
+!*.hpp
+
+# Allow documentation
+!*.md
+
+# Allow gitignore itself
+!.gitignore
+
+# Ignore VS Code settings
+.vscode/
